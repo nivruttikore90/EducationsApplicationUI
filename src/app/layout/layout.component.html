@@ -1,0 +1,37 @@
+<div class="flex h-screen">
+    <!-- Left Sidebar -->
+    <div class="w-64 bg-gray-800 text-white p-4">
+      <h1 class="text-xl font-semibold mb-8">Student Management</h1>
+      <ul>
+        <li class="mb-4">
+          <a routerLink="/dashboard" class="text-gray-400 hover:text-white">Dashboard</a>
+        </li>
+        <li class="mb-4">
+          <a routerLink="/students" class="text-gray-400 hover:text-white">Students</a>
+        </li>
+        <li class="mb-4">
+          <a routerLink="/courses" class="text-gray-400 hover:text-white">Courses</a>
+        </li>
+        <li class="mb-4">
+          <a routerLink="/reports" class="text-gray-400 hover:text-white">Reports</a>
+        </li>
+      </ul>
+    </div>
+  
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col">
+      <!-- Top Bar -->
+      <div class="bg-blue-600 text-white p-4 flex justify-between items-center">
+        <h1 class="text-2xl font-semibold">{{ pageTitle }}</h1>
+        <div class="flex gap-4">
+          <button class="bg-blue-700 hover:bg-blue-500 text-white px-4 py-2 rounded">Add New</button>
+          <button class="bg-blue-700 hover:bg-blue-500 text-white px-4 py-2 rounded">Settings</button>
+        </div>
+      </div>
+  
+      <!-- Dynamic Content -->
+      <div class="p-10 overflow-auto">
+      </div>
+    </div>
+  </div>
+  
